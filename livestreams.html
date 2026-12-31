@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#4A1A1F">
-<meta name="description" content="Watch the East Tennessee mountains live this fall. Wifi Squared's live cameras look out over Wears Valley and Bluff Mountain, right as the leaves turn.">
+<meta name="description" content="Watch the East Tennessee mountains live this winter, from Wifi Squared's cameras over Wears Valley and Bluff Mountain.">
 <link rel="canonical" href="https://wifisquared.com/livestreams">
 
 <!-- Share cards (Facebook, X, iMessage, etc.). The image is a real frame
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wifi Squared">
 <meta property="og:title" content="Wifi Squared Livestreams">
-<meta property="og:description" content="Watch the East Tennessee mountains live this fall, from cameras over Wears Valley and Bluff Mountain.">
+<meta property="og:description" content="Watch the East Tennessee mountains live this winter, from Wifi Squared's cameras over Wears Valley and Bluff Mountain.">
 <meta property="og:url" content="https://wifisquared.com/livestreams">
 <meta property="og:image" content="https://wifisquared.com/images/livestreams-og.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="Live camera view from Bluff Mountain: fall color in the foreground and blue ridgelines of the East Tennessee mountains behind.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Wifi Squared Livestreams">
-<meta name="twitter:description" content="Watch the East Tennessee mountains live this fall, from cameras over Wears Valley and Bluff Mountain.">
+<meta name="twitter:description" content="Watch the East Tennessee mountains live this winter, from Wifi Squared's cameras over Wears Valley and Bluff Mountain.">
 <meta name="twitter:image" content="https://wifisquared.com/images/livestreams-og.jpg">
 <meta name="twitter:image:alt" content="Live camera view from Bluff Mountain: fall color in the foreground and blue ridgelines of the East Tennessee mountains behind.">
 
@@ -122,7 +122,7 @@ html,body{max-width:100%;overflow-x:clip}
     <div class="crumb"><a href='/'>Home</a> / Livestreams</div>
     <div class="eyebrow"><span class="dot" aria-hidden="true"></span>Live now</div>
     <h1>Wifi Squared Livestreams</h1>
-    <p class="lede">Fall is when the East Tennessee mountains put on their best show. The ridgelines go gold, orange and red, and the valleys fill with color. Wherever you are, you can watch it happen live from our cameras over Wears Valley and Bluff Mountain.</p>
+    <p class="lede">Winter in the East Tennessee mountains has a quiet beauty of its own—crisp blue ridgelines, misty valley mornings, and the occasional dusting of snow across the peaks. Wherever you are, you can watch it happen live from our cameras over Wears Valley and Bluff Mountain.</p>
     <p>Pull one up on your phone at lunch, put one on the big screen at home, or send a link to someone who misses the Smokies. Every camera is a live feed, so what you see changes with the light and the weather through the day.</p>
   </div>
 </section>
@@ -175,7 +175,7 @@ html,body{max-width:100%;overflow-x:clip}
 /* Share button: native share sheet on phones, copy-link fallback elsewhere. */
 document.getElementById('shareBtn').addEventListener('click',async function(){
   const url='https://wifisquared.com/livestreams', msg=document.getElementById('shareMsg');
-  const data={title:'Wifi Squared Livestreams',text:'Watch the East Tennessee mountains live this fall.',url:url};
+  const data={title:'Wifi Squared Livestreams',text:'Watch the East Tennessee mountains live this winter.',url:url};
   try{
     if(navigator.share){await navigator.share(data);return}
     await navigator.clipboard.writeText(url);msg.textContent='Link copied.';
